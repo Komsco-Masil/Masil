@@ -3,3 +3,6 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# 비밀값이 들어가는 설정 파일 (예시는 .env.example)
+.env
